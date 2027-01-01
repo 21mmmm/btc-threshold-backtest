@@ -1,2 +1,3 @@
 # btc-threshold-backtest
-High-performance vectorized threshold backtesting using PyTorch with CPU and CUDA support.
+1.merged.csv 是分钟线数据
+2.结果比较有趣
